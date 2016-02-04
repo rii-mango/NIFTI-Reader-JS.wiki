@@ -1,3 +1,4 @@
+- toString() to dump formatted header info
 - test for little/big endian support
 - support for reading files
 - nifti-2
