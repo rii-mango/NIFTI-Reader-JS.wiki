@@ -1,0 +1,5 @@
+- test for little/big endian support
+- support for reading files
+- nifti-2
+- support for hdr/img?
+- support for extension data
