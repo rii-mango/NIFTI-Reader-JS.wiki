@@ -3,3 +3,4 @@
 - nifti-2
 - support for hdr/img?
 - support for extension data
+- fold this library into Papaya, removing old Papaya NIFTI code
