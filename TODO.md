@@ -1,3 +1,2 @@
 - support for reading files
 - support for hdr/img?
-- support for extension data
