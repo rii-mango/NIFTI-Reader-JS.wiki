@@ -15,8 +15,6 @@ nifti
         * [.getQformMat()](#nifti.NIFTI1+getQformMat) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
         * [.convertNiftiQFormToNiftiSForm(qb, qc, qd, qx, qy, qz, dx, dy, dz, qfac)](#nifti.NIFTI1+convertNiftiQFormToNiftiSForm) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
         * [.convertNiftiSFormToNEMA(R)](#nifti.NIFTI1+convertNiftiSFormToNEMA) ⇒ <code>string</code>
-        * [.nifti_mat33_mul(A, B)](#nifti.NIFTI1+nifti_mat33_mul) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
-        * [.nifti_mat33_determ(R)](#nifti.NIFTI1+nifti_mat33_determ) ⇒ <code>number</code>
         * [.getExtensionLocation()](#nifti.NIFTI1+getExtensionLocation) ⇒ <code>number</code>
         * [.getExtensionSize(data)](#nifti.NIFTI1+getExtensionSize) ⇒ <code>number</code>
         * [.getExtensionCode(data)](#nifti.NIFTI1+getExtensionCode) ⇒ <code>number</code>
@@ -30,8 +28,6 @@ nifti
         * [.getQformMat](#nifti.NIFTI2+getQformMat) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
         * [.convertNiftiQFormToNiftiSForm](#nifti.NIFTI2+convertNiftiQFormToNiftiSForm) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
         * [.convertNiftiSFormToNEMA](#nifti.NIFTI2+convertNiftiSFormToNEMA) ⇒ <code>string</code>
-        * [.nifti_mat33_mul](#nifti.NIFTI2+nifti_mat33_mul) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
-        * [.nifti_mat33_determ](#nifti.NIFTI2+nifti_mat33_determ) ⇒ <code>number</code>
         * [.readHeader(data)](#nifti.NIFTI2+readHeader)
         * [.toFormattedString()](#nifti.NIFTI2+toFormattedString) ⇒ <code>string</code>
         * [.getExtensionLocation()](#nifti.NIFTI2+getExtensionLocation) ⇒ <code>number</code>
@@ -103,8 +99,6 @@ nifti
     * [.getQformMat()](#nifti.NIFTI1+getQformMat) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
     * [.convertNiftiQFormToNiftiSForm(qb, qc, qd, qx, qy, qz, dx, dy, dz, qfac)](#nifti.NIFTI1+convertNiftiQFormToNiftiSForm) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
     * [.convertNiftiSFormToNEMA(R)](#nifti.NIFTI1+convertNiftiSFormToNEMA) ⇒ <code>string</code>
-    * [.nifti_mat33_mul(A, B)](#nifti.NIFTI1+nifti_mat33_mul) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
-    * [.nifti_mat33_determ(R)](#nifti.NIFTI1+nifti_mat33_determ) ⇒ <code>number</code>
     * [.getExtensionLocation()](#nifti.NIFTI1+getExtensionLocation) ⇒ <code>number</code>
     * [.getExtensionSize(data)](#nifti.NIFTI1+getExtensionSize) ⇒ <code>number</code>
     * [.getExtensionCode(data)](#nifti.NIFTI1+getExtensionCode) ⇒ <code>number</code>
@@ -192,27 +186,6 @@ Converts sform to an orientation string (e.g., XYZ+--).  (See http://nifti.nimh.
 | --- | --- |
 | R | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
 
-<a name="nifti.NIFTI1+nifti_mat33_mul"></a>
-#### niftI1.nifti_mat33_mul(A, B) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
-Multiplies two 3x3 matrices.  (See http://nifti.nimh.nih.gov/pub/dist/src/niftilib/nifti1_io.c)
-
-**Kind**: instance method of <code>[NIFTI1](#nifti.NIFTI1)</code>  
-
-| Param | Type |
-| --- | --- |
-| A | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
-| B | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
-
-<a name="nifti.NIFTI1+nifti_mat33_determ"></a>
-#### niftI1.nifti_mat33_determ(R) ⇒ <code>number</code>
-Returns the determinant of a 3x3 matrix.  (See http://nifti.nimh.nih.gov/pub/dist/src/niftilib/nifti1_io.c)
-
-**Kind**: instance method of <code>[NIFTI1](#nifti.NIFTI1)</code>  
-
-| Param | Type |
-| --- | --- |
-| R | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
-
 <a name="nifti.NIFTI1+getExtensionLocation"></a>
 #### niftI1.getExtensionLocation() ⇒ <code>number</code>
 Returns the byte index of the extension.
@@ -292,8 +265,6 @@ Returns the extension code.
     * [.getQformMat](#nifti.NIFTI2+getQformMat) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
     * [.convertNiftiQFormToNiftiSForm](#nifti.NIFTI2+convertNiftiQFormToNiftiSForm) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
     * [.convertNiftiSFormToNEMA](#nifti.NIFTI2+convertNiftiSFormToNEMA) ⇒ <code>string</code>
-    * [.nifti_mat33_mul](#nifti.NIFTI2+nifti_mat33_mul) ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
-    * [.nifti_mat33_determ](#nifti.NIFTI2+nifti_mat33_determ) ⇒ <code>number</code>
     * [.readHeader(data)](#nifti.NIFTI2+readHeader)
     * [.toFormattedString()](#nifti.NIFTI2+toFormattedString) ⇒ <code>string</code>
     * [.getExtensionLocation()](#nifti.NIFTI2+getExtensionLocation) ⇒ <code>number</code>
@@ -379,27 +350,6 @@ Converts qform to an affine.  (See http://nifti.nimh.nih.gov/pub/dist/src/niftil
 <a name="nifti.NIFTI2+convertNiftiSFormToNEMA"></a>
 #### niftI2.convertNiftiSFormToNEMA ⇒ <code>string</code>
 Converts sform to an orientation string (e.g., XYZ+--).  (See http://nifti.nimh.nih.gov/pub/dist/src/niftilib/nifti1_io.c)
-
-**Kind**: instance property of <code>[NIFTI2](#nifti.NIFTI2)</code>  
-
-| Param | Type |
-| --- | --- |
-| R | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
-
-<a name="nifti.NIFTI2+nifti_mat33_mul"></a>
-#### niftI2.nifti_mat33_mul ⇒ <code>Array.&lt;Array.&lt;number&gt;&gt;</code>
-Multiplies two 3x3 matrices.  (See http://nifti.nimh.nih.gov/pub/dist/src/niftilib/nifti1_io.c)
-
-**Kind**: instance property of <code>[NIFTI2](#nifti.NIFTI2)</code>  
-
-| Param | Type |
-| --- | --- |
-| A | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
-| B | <code>Array.&lt;Array.&lt;number&gt;&gt;</code> | 
-
-<a name="nifti.NIFTI2+nifti_mat33_determ"></a>
-#### niftI2.nifti_mat33_determ ⇒ <code>number</code>
-Returns the determinant of a 3x3 matrix.  (See http://nifti.nimh.nih.gov/pub/dist/src/niftilib/nifti1_io.c)
 
 **Kind**: instance property of <code>[NIFTI2](#nifti.NIFTI2)</code>  
 
